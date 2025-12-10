@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: space mono;
+}
+
+toppinsj {
+    width: 200px;
+    height: 120px;
+    background-color: #f5f5ee;
+    margin-bottom: 1em;
+    text-align: center;
+    padding: 20px;
+    box-shadow: 0px 0px 5px 0px rgba(128, 128, 128, 0.471);
+    border-radius: 10px;
+}
+
+.wrapper{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+}

@@ -1,0 +1,442 @@
+/* Reset + box-sizing */
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style-type: none;
+    box-sizing: border-box;
+    font-family: 'Space Mono', system-ui, sans-serif;
+}
+
+body{
+    background-image: url('./image/Gradient\ iPad\ Wallpapers.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    
+}
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 1.5rem;
+    padding: 10px;
+    flex-wrap: wrap;
+}
+
+.name{
+    margin: 0 auto;
+    font-weight: 600;
+    font-size: 20px;
+    color: rgb(4, 72, 166)
+}
+.head-2 a i{
+    color: rgb(4, 72, 166);
+}
+
+.hero{
+    margin: 0 auto;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.hero-text{
+    font-size: 50px;
+    font-weight: 700;
+    color: rgb(4, 72, 166);
+}
+
+/* Section with image on the right and text on the left */
+.sect-1{
+    display: flex;
+    justify-content: space-around;
+    /* border: 2px solid #ddd; */
+    width: 100%;
+    gap: 1em;
+    align-items: flex-start; /* top-align columns so left text sits at the top */
+    margin-top: 30px;
+    padding: 1rem;
+}
+
+.right{
+    max-width: 420px;
+    width: 100%;
+    border: 10px solid rgb(4, 72, 166);
+    max-height: 380px;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.right img{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    margin: 0 auto;
+}
+
+.left{
+    margin-top: 0;
+    padding-top: 0;
+}
+
+.left-big{
+    margin-top: 10px;
+    font-size: 30px;
+    font-weight: 600;
+    color: rgb(4, 72, 166);
+}
+.left-small{
+    margin-top: 60px;
+    color: rgb(4, 72, 166);
+}
+
+.get{
+    display: inline-block; 
+    margin-top: 2.5rem;   
+    text-align: center;
+    
+}
+
+.get button{
+    background: #fff;
+    color:rgb(4, 72, 166);
+    border: none;
+    padding: 0.75rem 1.25rem;
+    font-weight: 700;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform .12s ease, box-shadow .18s ease;
+    display: inline-block;
+    line-height: 1;
+
+}
+.get button:hover{
+    transform: translateY(-3px);
+
+    box-shadow: 0 10px 18px rgb(139, 187, 255), 0 0 12px rgb(139, 187, 255);
+}
+.get button:active{ transform: translateY(0); box-shadow: none; }
+.get button:focus{
+    outline: none;
+    box-shadow: 0 0 25px rgb(4, 72, 166), 0 0 55px rgb(4, 72, 166);
+    border-radius: 8px;
+}
+
+
+
+.sect-2{
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    margin-top: 2rem; 
+}
+.sect2p{
+    margin-top: 0;
+    margin-bottom: 1.5rem; 
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 1.25;
+    color: rgb(4, 72, 166);
+}
+
+/* @media (max-width: 800px){
+    .sect2p{
+        font-size: 1.05rem;
+        margin-bottom: 1rem; 
+    }
+}
+@media (max-width: 600px){
+    .get{ width: 100%; text-align: center; }
+    .get button{ width: 100%; box-sizing: border-box; }
+} */
+
+
+.sect2-left p{
+    margin-bottom: 1.25rem;
+    font-size: 1.4rem; 
+    font-weight: 700;
+    line-height: 1.2;
+    color: rgb(4, 72, 166)
+}
+
+/* @media (max-width: 800px){
+    .sect2-left p{
+        font-size: 1.15rem; 
+    }
+} */
+
+.sect2-left img{
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.sect2-left{
+    margin-top: 0; 
+}
+
+.sect2p2{
+    color: rgb(4, 72, 166); 
+    margin-bottom: 20px;
+}
+
+
+.sect2-right{
+    padding: 0.75rem 1rem;
+}
+
+.sect2-right ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+
+.sect2-right ul li{
+    padding: 0.6rem 0;
+    margin-bottom: 0.8rem; 
+    transition: transform .12s ease, box-shadow .18s ease;
+    color: rgb(4, 72, 166);
+}
+
+@keyframes fadeSlideUp{
+    from{ opacity: 0; transform: translateY(12px); }
+    to{ opacity: 1; transform: translateY(0); }
+}
+
+/* stagger delays */
+.sect2-right ul li:nth-child(1){ animation-delay: .06s; }
+.sect2-right ul li:nth-child(2){ animation-delay: .12s; }
+.sect2-right ul li:nth-child(3){ animation-delay: .18s; }
+.sect2-right ul li:nth-child(4){ animation-delay: .24s; }
+.sect2-right ul li:nth-child(5){ animation-delay: .3s; }
+.sect2-right ul li:nth-child(6){ animation-delay: .36s; }
+.sect2-right ul li:nth-child(7){ animation-delay: .42s; }
+.sect2-right ul li:nth-child(8){ animation-delay: .48s; }
+
+/* respect reduced motion */
+@media (prefers-reduced-motion: reduce){
+    .sect2-right ul li{ animation: none; opacity: 1; transform: none; }
+}
+
+@media (max-width: 800px){
+    .sect2-right{ padding: 0.5rem 0.75rem; }
+    .sect2-right ul li{ padding: 0.5rem 0; margin-bottom: 0.6rem; }
+}
+/* Responsive: on small screens images should scale naturally */
+@media (max-width: 800px){
+    .header{ gap: 1rem; }
+    .sect-1{ flex-direction: column; align-items: center; }
+    .right{ max-width: 100%; }
+    .right img{ width: 100%; height: auto; }
+}
+
+
+.sect3{
+    /* border: 2px solid black; */
+    margin-top: 50px;
+    margin-bottom: 50px;
+    /* padding: 60px; */
+}
+.wrapper{
+    display: grid;
+    /* use a single column layout */
+    grid-template-columns: 1fr;
+    justify-items: center; /* center items in the single column */
+    align-items: center;
+    gap: 5em;
+    width: 80%;
+    margin: auto;
+    margin-top: 40px;
+    /* border: 2px solid black; */
+}
+.sect3-p{
+    text-align: center;
+}
+
+.box{
+    background-color: white;
+    width: 60%;
+    padding: 80px;
+    box-shadow: 0 8px 18px rgba(15,20,25,0.08);
+    border-radius: 20px;
+    transition: box-shadow .18s ease, transform .12s ease;
+}
+
+/* playful/comical variant */
+/* .box--comical, */
+.box.comical{
+    box-shadow: -10px 12px 0 rgba(53, 168, 240, 0.3), 12px 28px 48px rgba(53, 168, 240, 0.3);
+    transform: rotate(-2deg);
+}
+.box--comical {
+  position: relative;
+  display: inline-block;
+  padding: 20px;
+  box-shadow: -10px 12px 0 rgba(53, 168, 240, 0.3),
+              12px 28px 48px rgba(53, 168, 240, 0.3);
+  transform: rotate(-2deg);
+  background: #fff;
+}
+
+.box-items {
+  border: 3px solid #35a8f0; /* inner border */
+  padding: 10px;
+}
+
+.box-img img {
+  width: 120px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+.box-words {
+  position: absolute;
+  top: -30px; /* shift text outside */
+  left: 50%;
+  transform: translateX(-50%);
+  background: #fff;
+  padding: 5px 10px;
+  font-family: "Comic Sans MS", cursive;
+  font-weight: bold;
+  color: rgb(4, 72, 166);
+}
+
+footer{
+    padding: 30px;
+    text-align: center;
+
+}
+
+
+.head-2 a i {
+  display: inline-block;
+  font-size: 28px;              /* adjust size as needed */
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  margin: 0 10px;
+  cursor: pointer;
+}
+
+/* Default look: slightly pressed in */
+.head-2 a i {
+  box-shadow: inset 0 -3px 0 rgba(4,72,166,0.4);
+}
+
+/* Hover effect: bottom pops out like a piano key */
+.head-2 a i:hover {
+  transform: translateY(-3px);  /* lift upward slightly */
+  box-shadow: 0 4px 0 rgba(4,72,166,0.3); /* bottom edge pops out */
+}
+
+
+/* THE MEDIA QUERY */
+
+    
+@media(max-width:916px){ 
+    
+   
+    .head-1 img{
+        display: none;
+    }
+    .head-2 a i{
+        display: none;
+    }
+    .left-small{
+        margin-top: 12px;
+    }
+    .sect-2{
+        display: block;
+        margin-top: 30px;
+        /* margin: auto; */
+        place-items: center;
+    }
+    .sect2-left p{
+        white-space: nowrap;
+    }
+    .last-word{
+        display: flex;
+        gap:30em;
+    }
+}
+
+
+
+
+/* 📱 Small screens (phones) */
+@media (max-width: 480px) {
+    body{
+        max-width: 100%;
+    }
+  .header {
+    flex-direction: column;
+    text-align: center;
+  }
+  .head-1 img {
+    width: 45px;
+  }
+  .head3 .name {
+    font-size: 1rem;
+    margin-top: 8px;
+  }
+  .head-2 {
+    margin-top: 10px;
+    flex-wrap: nowrap; /* keep icons on one line */
+  }
+  .head-2 a {
+    font-size: 1.1rem;
+  }
+  .last-word{
+    display: flex;
+    gap: 20em;
+  }
+}
+
+/* 📲 Medium screens (tablets) */
+@media (min-width: 481px) and (max-width: 768px) {
+    body{
+        width: 70%;
+    }
+  .header {
+    flex-wrap: wrap;
+    text-align: center;
+  }
+  .head3 {
+    flex: 1 1 100%;
+    margin-top: 8px;
+  }
+  .head-2 {
+    margin-top: 10px;
+    justify-content: center;
+  }
+  .last-word{
+    display: flex;
+    gap: 10em;
+  }
+}
+
+/* 💻 Large screens (desktop) */
+@media (min-width: 769px) {
+    body{
+        max-width: 100%;
+    }
+  .head3 .name {
+    font-size: 1.4rem;
+  }
+  .head-2 a {
+    font-size: 1.4rem;
+  }
+  .last-word{
+    display: flex;
+    gap: 5em;
+  }
+}
+
+@media(max-width:330px){
+    .last-word{
+        font-size: 0.2em;
+    }
+}
+
